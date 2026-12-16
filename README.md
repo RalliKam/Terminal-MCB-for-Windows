@@ -2,8 +2,6 @@
 
 Terminal MBC for Windows is a portable serial terminal for the Z80-MBC, Z80-MBC2 and V20-MBC. This preview supports one active serial connection at a time and requires .NET Framework 4.8 or later.
 
-If you downloaded the ZIP archive, extract it to a folder where you can save files. The only file you need to run the application is **Terminal MBC for Windows.exe**.
-
 ## Try it without a board
 
 1. Run **Terminal MBC for Windows.exe**. The application starts with all COM ports closed.
@@ -74,8 +72,3 @@ Existing profiles from the previous release are loaded automatically if the new 
 | `& ".\Terminal MBC for Windows.exe" --user` | Read and save profiles only in the user folder. Without this option, an existing XML file next to the executable takes precedence. |
 | `& ".\Terminal MBC for Windows.exe" --demo` | Start with the offline test screen. |
 
-## Build and test
-
-From the source directory, run `.\build.ps1` in PowerShell to build the x64 executable with the .NET Framework C# compiler. Run `.\build.ps1 -Test` to also build and run the test suite and save rendered views in the `bin` folder. Run `.\build.ps1 -Test -Package` to build, test and package the executable with this English README. No external packages are required.
-
-The tests use simulated XMODEM peers and the application's WPF renderer. This preview is unsigned. Testing with physical USB adapters and boards, checking compatibility with the operating systems and transfer programs on the boards, and a separate Windows 10 test are still pending.
