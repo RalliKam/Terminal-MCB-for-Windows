@@ -32,6 +32,8 @@ Extract the application ZIP to a writable folder and run **Terminal MBC for Wind
 
 ## CP/M file manager
 
+<img width="1080" height="778" alt="grafik" src="https://github.com/user-attachments/assets/4dbad35a-8f18-4cb8-8cd1-72d41489222c" />
+
 The **File manager** button opens a second window using the terminal's existing COM connection. The left pane shows Windows files and works offline. The right pane shows one user area on a **Z80 running CP/M 2.2 or CP/M 3**. The Z80 helper cannot run in native V20 mode or under CP/M-86.
 
 **Use a copy of your disk image for the first transfer.** Starting MBCFILE and connecting the file manager leave your files intact.
