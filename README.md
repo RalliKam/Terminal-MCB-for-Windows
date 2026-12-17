@@ -2,7 +2,7 @@
 
 [Deutsche Anleitung](README.de.md) · [Quick start](#quick-start) · [File manager](#cpm-file-manager) · [Troubleshooting](#troubleshooting-file-transfers)
 
-Terminal MBC for Windows is a portable serial terminal for the **Z80-MBC**, **Z80-MBC2** and **V20-MBC**. Use it to run a CP/M session, paste BASIC listings at a controlled speed and transfer files over a serial cable. On a Z80 running CP/M 2.2 or CP/M 3, you can copy a folder of files to a disk image while the SD card stays in the board.
+Terminal MBC for Windows is a portable serial terminal for the **Z80-MBC**, **Z80-MBC2**. Use it to run a CP/M session, paste BASIC listings at a controlled speed and transfer files over a serial cable. On a Z80 running CP/M 2.2 or CP/M 3, you can copy a folder of files to a disk image while the SD card stays in the board.
 
 | Feature | What you can do |
 |---|---|
