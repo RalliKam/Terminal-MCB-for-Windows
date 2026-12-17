@@ -1,4 +1,4 @@
-# Terminal MBC for Windows 0.2 · Windows x64
+# Terminal MBC for Windows 0.3 · Windows x64
 
 Terminal MBC for Windows is a portable serial terminal for the Z80-MBC, Z80-MBC2 and V20-MBC. This preview supports one active serial connection at a time and requires .NET Framework 4.8 or later.
 
