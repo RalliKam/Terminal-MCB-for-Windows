@@ -16,15 +16,12 @@ Terminal MBC for Windows is a portable serial terminal for the **Z80-MBC**, **Z8
 
 - **Drop a folder** from File Explorer into the Windows pane. The file list updates immediately, even offline. Dropping a folder leaves the files in place and resets the send mode to **Update**. Select the files and click **Send →** when you are ready.
 - **Green on black** gives the CP/M pane a classic terminal display. It uses the font from the current board profile. Selected files appear in reverse video.
-- **Keep earlier releases** by extracting version 2.0 to a separate folder. To reuse portable settings, copy `Terminal MBC for Windows.xml` from your previous folder before first launch.
 
 | Your current setup | What to update |
 |---|---|
 | Terminal 1.1 or 1.1.1 with MBCFILE 1.1 | Run the new Windows application. Keep the existing Z80 helper. |
 | Terminal 1.0 with MBCFILE 1.0 | Update the Windows application and [install MBCFILE 1.1](#install-the-z80-helper) on the board. |
 | Terminal or XMODEM only | The Windows EXE is all you need. |
-
-Check **Help → About Terminal MBC for Windows** for version **2.0.0**. The welcome screen on the board still says **MBCFILE 1.1**.
 
 ## Quick start
 
@@ -84,17 +81,6 @@ The manager reads the selected source data into memory before replacing files. I
 ### Troubleshooting file transfers
 
 The free byte count applies to the whole drive. The file list shows only the selected user area. A drive can have free data blocks even when all directory entries are in use.
-
-| Symptom | What to check |
-|---|---|
-| A folder drop has no effect | Drop one existing folder on the left while the file manager is idle. Individual files and multiple folders are ignored. You can also use **Choose folder**. |
-| Small files trigger a space warning in version 1.1 | Use version 2.0 and retry in **Update** mode. There is no need to empty the drive. |
-| CP/M cannot create a temporary file | Check that the drive is writable and has free directory entries. A new file needs at least one entry, even if it is empty. |
-| Too few free data blocks | Allow space for temporary copies. Each small file can occupy a whole allocation block. Try a smaller selection. |
-| The selection exceeds 8 MiB | Split the upload into smaller batches using **Update** or **Add missing**. **Replace** clears the target area each time. |
-| Invalid name or **! 8.3** | Use simple ASCII filenames with up to eight characters and a three-character extension. Check for duplicates after conversion to uppercase. Unsupported CP/M names block a complete backup. Windows reserves device names such as `CON`. |
-| A Windows file is missing from the list | Choose its containing folder directly. The manager excludes hidden files, system files, reparse points and subfolders. |
-| No reply or an interrupted transfer | If MBCFILE is still running, press **Esc** in the terminal. Check the disk before retrying. Inspect any `MFxxxxxx.$$$` or `MFxxxxxx.BAK` files. A BAK file may hold the original. |
 
 **Cancel** stops the transfer between requests. Files already copied stay in place.
 
