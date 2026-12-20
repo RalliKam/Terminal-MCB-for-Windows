@@ -173,6 +173,3 @@ Existing profiles from the previous release are loaded automatically if the new 
 | `& ".\Terminal MBC for Windows.exe" --user` | Read and save profiles only in the user folder. Without this option, an existing XML file next to the executable takes precedence. |
 | `& ".\Terminal MBC for Windows.exe" --demo` | Start with the offline test screen. |
 
-## Preview status
-
-The Windows application is unsigned. Automated tests cover WPF folder drop events, simulated XMODEM transfers and the Z80 helper running in an emulator with simulated CP/M 2.2, 3.0 and 3.1 file services. Testing on physical boards with real CP/M installations and a separate Windows 10 test are still pending.
